@@ -1,0 +1,21 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header__nav {
+    width: 90%;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+header {
+    background-color: gray;
+}
+
+.nav__button {
+    
+}
