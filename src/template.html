@@ -3,18 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <title>Restaurant</title>
   </head>
   <body>
     <header>
-      <nav class="header__nav">
-        <button class="nav__button">Home</button>
-        <button>Menu</button>
-        <button>About</button>
-      </nav>
+      <div class="container flex header__div">
+        <span>Title</span>
+        <nav class="flex header__nav">
+          <button class="button">Home</button>
+          <button class="button">Menu</button>
+          <button class="button">About</button>
+        </nav>
+      </div>
     </header>
-    <div id="content">
-      
-    </div>
+    <div id="content"></div>
+
+    <footer>
+      <div>
+        <div>
+          <img src="./assets/images/intagram-icon.svg" alt="instagram" />
+          <img src="./assets/images/tiktok-icon.svg" alt="tiktok" />
+        </div>
+        <div>
+          <button>Home</button>
+          <button>Menu</button>
+          <button>About</button>
+        </div>
+        <p>© 2026 Title</p>
+      </div>
+    </footer>
   </body>
 </html>
