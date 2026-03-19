@@ -4,26 +4,34 @@ import placeholderImg from "../../assets/images/images.png"
 export function landingPage(imageSrc) {
     const contentDiv = document.getElementById('content');
 
-    contentDiv.appendChild(makeBanner());
+    contentDiv.appendChild(makeBanner(imageSrc));
     contentDiv.appendChild(makeInfoSection());
 
 }
 
-function makeBanner() {
+function makeBanner(imgBanner) {
 
     const section = document.createElement("section");
     const div = document.createElement("div");
     const title = document.createElement("h1");
     const para = document.createElement("p");
+    const img = document.createElement("img");
 
     title.textContent = "Lorem Ipsum";
     para.textContent = `Lorem ipsum dolor sit amet, consectetur adipiscing 
     elit, sed do eiusmod tempor incididunt ut labore.`
+    img.src = imgBanner;
 
+    section.classList = "banner";
+    img.classList = "banner__img";
+    div.classList = "banner__div";
+    div.classList.add('container');
+    
     div.appendChild(title);
     div.appendChild(para);
 
     section.appendChild(div);
+    section.appendChild(img);
 
 
     return section;
