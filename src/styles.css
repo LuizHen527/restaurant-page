@@ -36,6 +36,18 @@
     flex-direction: column;
 }
 
+.center {
+    justify-content: center;
+}
+
+.gap-small {
+    gap: 1rem;
+}
+
+.icon {
+    width: 2rem;
+}
+
 html {
     font-family: "Roboto", sans-serif;
 }
@@ -58,4 +70,18 @@ header {
 
 body {
     background-color: #FFE7D2;
+}
+
+/* Footer */
+
+footer {
+    background-color: #B55500;
+    padding: 2rem 0;
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 1rem;
+}
+
+footer > div:nth-child(2n) > button {
+    font-size: 1rem;
 }
