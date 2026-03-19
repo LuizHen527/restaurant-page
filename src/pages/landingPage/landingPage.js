@@ -68,6 +68,16 @@ function makeInfoSection() {
 
     imgCardTwo.src = placeholderImg;
 
+    section.classList = "info-section";
+    section.classList.add("flex", "column");
+    title.classList = "info__title";
+    divCards.classList = "flex";
+    divCards.classList.add("container", "info__cards");
+    divCardOne.classList = "card";
+    divCardOne.classList.add("info__card-one");
+    divCardTwo.classList = "card";
+    divCardTwo.classList.add("info__card-two")
+
 
     section.appendChild(title);
     section.appendChild(divCards);

@@ -1,3 +1,12 @@
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 15px 15px 30px 10px rgba(0, 0, 0, 0.1);
+    width: 25%;
+    border: 1px solid rgba(127, 17, 224, 0.1);
+}
+
 .banner {
     position: relative;
 }
@@ -12,4 +21,45 @@
     width: 100%;
     height: 30rem;
     object-fit: cover;
+}
+
+.info-section {
+    padding: 3rem 0;
+    gap: 4rem;
+}
+
+.info__title {
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.info__cards {
+    justify-content: center;
+    gap: 10%;
+}
+
+.info__card-one {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    gap: 13%;
+}
+
+.info__card-one > h3 {
+    margin-bottom: 1rem;
+}
+
+.info__card-two {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.info__card-two > p {
+    text-align: center;
 }
