@@ -1,0 +1,49 @@
+.card-food {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 15px 15px 30px 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(127, 17, 224, 0.1);
+}
+
+.card-food > img {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    width: 25%;
+    
+}
+
+.card-food > div {
+    width: 100%;
+    padding: 1.5rem;
+    justify-content: space-between;
+}
+
+.card-food > div > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.button-order {
+    border: 0;
+    background-color: #FF8A24;
+    color: #FFFFFF;
+    padding: .7rem 4rem;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.5rem;
+    border-radius: 10px;
+}
+
+.price-tag {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.cards {
+    gap: 3rem;
+}
+
+.menu-content {
+    padding: 5rem 0;
+    gap: 3rem;
+}

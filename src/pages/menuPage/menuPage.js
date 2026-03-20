@@ -1,4 +1,5 @@
-import placeholderImg from "../../assets/images/images.png"
+import placeholderImg from "../../assets/images/images.png";
+import "./menuPage.css";
 
 export default function menuPage() {
     const divContent = document.getElementById('content');
@@ -10,14 +11,19 @@ export default function menuPage() {
     pageTitle.textContent = "Lorem Ipsum"
 
 
-    container.classList = "flex"
-    container.classList.add("column", "container")
+    container.classList = "flex";
+    container.classList.add("column", "container", "menu-content");
+    divCards.classList = "cards";
+    divCards.classList.add("flex", "column")
 
 
     divContent.appendChild(container);
     container.appendChild(pageTitle);
     container.appendChild(divCards);
 
+    divCards.appendChild(makeFoodCard());
+    divCards.appendChild(makeFoodCard());
+    divCards.appendChild(makeFoodCard());
     divCards.appendChild(makeFoodCard());
 }
 
@@ -41,6 +47,15 @@ function makeFoodCard() {
     price.textContent = "$30,00";
 
 
+    card.classList = "card-food";
+    card.classList.add("flex");
+
+    contentCard.classList = "flex"
+    contentCard.classList.add("column");
+
+    btnOrder.classList = "button-order";
+
+    price.classList = "price-tag";
 
 
 
@@ -51,8 +66,8 @@ function makeFoodCard() {
     contentCard.appendChild(description);
     contentCard.appendChild(buttonPriceDiv);
 
-    buttonPriceDiv.appendChild(btnOrder);
     buttonPriceDiv.appendChild(price);
+    buttonPriceDiv.appendChild(btnOrder);
 
     return card
 
