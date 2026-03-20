@@ -70,6 +70,7 @@ header {
 
 body {
     background-color: #FFE7D2;
+    min-height: 100vh;
 }
 
 /* Footer */

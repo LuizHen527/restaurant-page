@@ -2,9 +2,10 @@ import { landingPage } from "./pages/landingPage/landingPage.js";
 import img from "./assets/images/images.png";
 import "./styles.css";
 import menuPage from "./pages/menuPage/menuPage.js";
+import { aboutPage } from "./pages/aboutPage/aboutPage.js";
 
 (function () {
-  menuPage(img);
+  aboutPage(img);
 
   const btnHome = document.getElementsByClassName("button--home");
   const btnMenu = document.getElementsByClassName("button--menu");
@@ -27,7 +28,11 @@ import menuPage from "./pages/menuPage/menuPage.js";
   });
 
   addEventToButtons(btnAbout, () => {
-    console.log("AAAAAAAAAA");
+    let content = document.querySelector("#content");
+
+    content.innerHTML = "";
+
+    aboutPage();
   });
 })();
 
