@@ -17,6 +17,8 @@ import { aboutPage } from "./pages/aboutPage/aboutPage.js";
     content.innerHTML = "";
 
     landingPage(img);
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
   addEventToButtons(btnMenu, () => {
@@ -25,6 +27,8 @@ import { aboutPage } from "./pages/aboutPage/aboutPage.js";
     content.innerHTML = "";
 
     menuPage();
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
   addEventToButtons(btnAbout, () => {
@@ -33,6 +37,8 @@ import { aboutPage } from "./pages/aboutPage/aboutPage.js";
     content.innerHTML = "";
 
     aboutPage(img);
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 })();
 
