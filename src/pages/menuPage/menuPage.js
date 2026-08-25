@@ -13,7 +13,8 @@ export default function menuPage() {
     container.classList = "flex";
     container.classList.add("column", "menu-content");
     divCards.classList = "cards";
-    divCards.classList.add("flex", "column")
+    divCards.classList.add("flex", "column");
+    divContent.classList.add("column", "container");
 
 
     divContent.appendChild(container);

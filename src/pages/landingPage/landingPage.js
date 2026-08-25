@@ -4,6 +4,8 @@ import placeholderImg from "../../assets/images/images.png"
 export function landingPage(imageSrc) {
     const contentDiv = document.getElementById('content');
 
+    contentDiv.classList = "";
+
     contentDiv.appendChild(makeBanner(imageSrc));
     contentDiv.appendChild(makeInfoSection());
 

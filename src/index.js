@@ -5,7 +5,7 @@ import menuPage from "./pages/menuPage/menuPage.js";
 import { aboutPage } from "./pages/aboutPage/aboutPage.js";
 
 (function () {
-  aboutPage(img);
+  landingPage(img);
 
   const btnHome = document.getElementsByClassName("button--home");
   const btnMenu = document.getElementsByClassName("button--menu");
