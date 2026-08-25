@@ -19,7 +19,7 @@ function makeBanner(imgBanner) {
 
     title.textContent = "Lorem Ipsum";
     para.textContent = `Lorem ipsum dolor sit amet, consectetur adipiscing 
-    elit, sed do eiusmod tempor incididunt ut labore.`
+    elit, sed do eiusmod tempor incididunt ut l.`
     img.src = imgBanner;
 
     section.classList = "banner";
@@ -64,7 +64,7 @@ function makeInfoSection() {
 
     titleCardTwo.textContent = "Lorem ipsum";
     paraCardTwo.textContent = `Lorem ipsum dolor sit amet, consectetur 
-    Lorem ipsumdolor sit amet, consectetur`;
+    Lorem ipsumdolor sit amet, consectetu`;
 
     imgCardTwo.src = placeholderImg;
 

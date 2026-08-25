@@ -10,9 +10,8 @@ export default function menuPage() {
 
     pageTitle.textContent = "Lorem Ipsum"
 
-
     container.classList = "flex";
-    container.classList.add("column", "container", "menu-content");
+    container.classList.add("column", "menu-content");
     divCards.classList = "cards";
     divCards.classList.add("flex", "column")
 

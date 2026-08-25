@@ -32,7 +32,7 @@ import { aboutPage } from "./pages/aboutPage/aboutPage.js";
 
     content.innerHTML = "";
 
-    aboutPage();
+    aboutPage(img);
   });
 })();
 
