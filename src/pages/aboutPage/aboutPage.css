@@ -1,0 +1,21 @@
+.about-content {
+    padding: 5rem 0;
+}
+
+.about-section {
+    margin-bottom: 4rem;
+}
+
+.work-with-us__info {
+    gap: var(--spacing-300);
+}
+
+.info__button {
+    border: none;
+    background-color: var(--orange-400);
+    cursor: pointer;
+    width: 30%;
+    height: 3.3rem;
+    border-radius: 6px;
+    margin: 0 0 0 auto;
+}

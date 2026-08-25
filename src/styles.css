@@ -40,6 +40,12 @@
     font-size: 2.2rem;
 }
 
+/* Button - desktop */
+.text--preset-2 {
+    font-weight: 500;
+    font-size: 1.5rem;
+}
+
 .text--white {
     color: var(--white);
 }

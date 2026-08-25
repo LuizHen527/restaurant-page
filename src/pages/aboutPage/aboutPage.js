@@ -1,10 +1,16 @@
-
+import "./aboutPage.css"
 
 export function aboutPage(img) {
     const divContent = document.getElementById("content");
+    const container = document.createElement("div");
 
-    divContent.appendChild(makeAboutSection());
-    divContent.appendChild(makeWorkWithUsSection(img));
+    container.classList.add("about-content");
+    divContent.classList.add("column", "container");
+
+    container.appendChild(makeAboutSection());
+    container.appendChild(makeWorkWithUsSection(img));
+
+    divContent.appendChild(container);
 
 }
 
@@ -23,6 +29,10 @@ function makeAboutSection() {
     adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam 
     aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam 
     corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? `;
+
+    title.classList.add("text", "text--preset-1");
+    text.classList.add("text");
+    divContent.classList.add("gap-big", "flex", "column", "about-section");
 
 
     divContent.appendChild(title);
@@ -46,6 +56,13 @@ function makeWorkWithUsSection(img) {
     text.textContent = "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim  ";
     title.textContent = "Lorem Ipsum";
     button.textContent = "Work with us"
+
+
+    title.classList.add("text", "text--preset-1");
+    text.classList.add("text");
+    section.classList.add("flex", "gap-big2");
+    divInfo.classList.add("flex", "column", "work-with-us__info");
+    button.classList.add("info__button", "text--white", "text", "text--preset-2");
 
 
     section.appendChild(imgAA);
