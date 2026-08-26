@@ -47,6 +47,7 @@
     padding: 1rem;
     width: clamp(287px, 30%, 300px);
     gap: 13%;
+    flex-shrink: 0;
 }
 
 .info__card-one > h3 {
